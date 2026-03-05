@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 Список Покупок</h1>
+        
+        <form class="add-item">
+            <input type="text" class="item-input" placeholder="Що купити?" required>
+            <label>
+                <input type="checkbox" class="urgent-checkbox"> Терміново!
+            </label>
+            <button type="submit">Додати</button>
+        </form>
+
+        <div class="list-wrapper">
+            <ul class="shopping-list">
+                </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
